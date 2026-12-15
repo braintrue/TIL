@@ -20,4 +20,5 @@ _templates/til.md          # 하루 기록 템플릿
 
 - Velog: https://velog.io/@richman
 - Notion: https://app.notion.com/p/2026-12-13-SPF-DKIM-DMARC-401-vs-403-4358d9dc997b817faca8c5ad18028077
+- 2026-12-15 글: [GitHub](https://github.com/braintrue/TIL/blob/main/2026/12/2026-12-15.md)
 - 2026-12-13 글: [GitHub](https://github.com/braintrue/TIL/blob/main/2026/12/2026-12-13.md) · [Velog](https://velog.io/@richman/2026-12-13-메일-보안SPFDKIMDMARC-401-vs-403-접근통제-칼리-리눅스-입문) · [Notion](https://app.notion.com/p/2026-12-13-SPF-DKIM-DMARC-401-vs-403-4358d9dc997b817faca8c5ad18028077)
